@@ -1,9 +1,592 @@
-// AI Trend Tracker — auto-generated 2026-12-23 12:49:20
+// AI Trend Tracker — auto-generated 2026-12-24 12:54:15
 // DO NOT edit manually — re-run fetch_ai_news.py to refresh
 const ARTICLES_DATA = {
-  "last_updated": "2026-12-23T12:49:20.126769+00:00",
-  "total": 557,
+  "last_updated": "2026-12-24T12:54:15.717259+00:00",
+  "total": 527,
   "articles": [
+    {
+      "id": "11e00a194a1d",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-24T12:34:55+00:00",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cam...",
+      "category": "Big Tech News",
+      "color": "#e11d48"
+    },
+    {
+      "id": "78acf8878039",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-24T12:00:00+00:00",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what Spa...",
+      "category": "Big Tech News",
+      "color": "#e11d48"
+    },
+    {
+      "id": "86b11b9ab3ef",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjM4Tkg5X0V4dXQ4dHpvbG9NTFpzUTVtcXBsZV9zU0dMaHRGaWFHSVgxT3ppcGxGRUZpdDJFLVdwU2pGaTdKMW9qVEdpNV9NcF9MQjV0akgwSDlKRE9WRGdSN2toZkYzYlFfQmNBeHNpWk9kaTFtNXlxTzJZejU4dm9jczRzelpyWHZOblc3VjVhUGlIS1oxeQ?oc=5",
+      "source": "Gemini News",
+      "source_type": "company",
+      "published": "2026-12-24T11:46:27+00:00",
+      "summary": "Gemini Helium for cyber is Google's latest AI model for cyber defense&nbsp;&nbsp;The Decoder",
+      "category": "Models & Research",
+      "color": "#4285f4"
+    },
+    {
+      "id": "c8c2d2f63305",
+      "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15 - MacRumors",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2VnRGh2N1g3Y3Z6UjZKaUQ5cFR4c29NMWFVdENWTnh1TnptUDFjemY2eXhNR0J2THpMVHhDaDEtSnY5TWFHT3FWS01xcGs2ekp6TWlvQ3BXTDN5a1dEQzFWa21IelBlZ05haEp0QV9vVTd1YXBaQkt0N0N5SzVHRVRvMW9yRVdJMUhIU0E2SXNQM3VSNzk1bkhqMmlkUUpTc1RqNURmOThXQQ?oc=5",
+      "source": "ChatGPT News",
+      "source_type": "company",
+      "published": "2026-12-24T11:34:00+00:00",
+      "summary": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15&nbsp;&nbsp;MacRumors",
+      "category": "Models & Research",
+      "color": "#10a37f"
+    },
+    {
+      "id": "df4b07de0064",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-24T11:33:09+00:00",
+      "summary": "⬆ 190 points · 135 comments on Hacker News",
+      "category": "Models & Research",
+      "color": "#ff6600"
+    },
+    {
+      "id": "4fbbf2cd6ff7",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-24T11:27:03+00:00",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xt...",
+      "category": "Policy & Safety",
+      "color": "#e11d48"
+    },
+    {
+      "id": "8564f8161fe9",
+      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-24T11:16:44+00:00",
+      "summary": "⬆ 12 points · 2 comments on Hacker News",
+      "category": "Big Tech News",
+      "color": "#ff6600"
+    },
+    {
+      "id": "1193ab539ac4",
+      "title": "OpenAI Intel Mac Support Ends Jan. 15 for ChatGPT, Codex - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdjV6V3hZRVFMWHdCOE0yOWJiaE5TbWxJYU9FWF80aTh2cWRkZ0UzYk1TQzRaU2F4bF9sSy12VDhTcTVmMlp0NVpyb3NiUTg1cEZScl92d1UydE9Jb3EydDJBTTVxVUR1ak9ZYXhydDFXbmZ2a1VoWmtsRTc5VjdZdjV1ZVdXUQ?oc=5",
+      "source": "ChatGPT News",
+      "source_type": "company",
+      "published": "2026-12-24T11:08:30+00:00",
+      "summary": "OpenAI Intel Mac Support Ends Jan. 15 for ChatGPT, Codex&nbsp;&nbsp;shattered.io",
+      "category": "Models & Research",
+      "color": "#10a37f"
+    },
+    {
+      "id": "4edf54ae73ad",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "Wired",
+      "source_type": "news",
+      "published": "2026-12-24T11:00:00+00:00",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "category": "Big Tech News",
+      "color": "#6b7280"
+    },
+    {
+      "id": "b673d1273670",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "source": "Wired",
+      "source_type": "news",
+      "published": "2026-12-24T11:00:00+00:00",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "category": "Big Tech News",
+      "color": "#6b7280"
+    },
+    {
+      "id": "6d8551d8350e",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-24T10:50:37+00:00",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even ...",
+      "category": "Models & Research",
+      "color": "#e11d48"
+    },
+    {
+      "id": "5bc283c7cc2e",
+      "title": "OpenAI to Drop ChatGPT and Codex Support for Intel Macs on January 15 - The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2tlWE9zVWZXWFUzdG1WVjVKTnZNX2tkMGRseVhBMFZMNVlzN0MwVU5BbmdIODJIZ2N3TzNkUVVqQjFoMFo4SDV2QnBERGU2VW50TDRWY3RlQWhWWHlOcnhPYmQxb1dIWlVvbFQ5aFVTZ01wNXRhdkNKOVZfMkNhQkFqWnA2S0ZnVXlJUHY1LUpvbi1OclRsbEdrTTFLVHdTYXowbnB3?oc=5",
+      "source": "ChatGPT News",
+      "source_type": "company",
+      "published": "2026-12-24T10:30:32+00:00",
+      "summary": "OpenAI to Drop ChatGPT and Codex Support for Intel Macs on January 15&nbsp;&nbsp;The Mac Observer",
+      "category": "Models & Research",
+      "color": "#10a37f"
+    },
+    {
+      "id": "c8385a7f4cc1",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review",
+      "source_type": "news",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be...",
+      "category": "Models & Research",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "8b9a6fdd6885",
+      "title": "Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZy14WmhNUS1sbEF4anUtZktJRzJjWkVrMEpURmFBUTY4dXZOdjFPTTd0M3JSYlpJdzUzT3JOY0pzTFRyMHBtV2VIYUg2amZUMzhEdllpRGQxZEVzbGstdTdLQl8tTUtkZzNhWms0Y2NuZXBPTUl5SUJhc3lObVBwQU01TlZSdHo3ekNleHQtRlRRZDQ?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-24T09:11:00+00:00",
+      "summary": "Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models&nbsp;&nbsp;Yahoo Finance",
+      "category": "Models & Research",
+      "color": "#d4845a"
+    },
+    {
+      "id": "20f58c44b12c",
+      "title": "A Sonnet for Another Machine - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+      "source": "ChatGPT News",
+      "source_type": "company",
+      "published": "2026-12-24T08:17:48+00:00",
+      "summary": "A Sonnet for Another Machine&nbsp;&nbsp;OpenAI",
+      "category": "Models & Research",
+      "color": "#10a37f"
+    },
+    {
+      "id": "e28a071726ba",
+      "title": "Mistral Vibe CLI: What It Is and How to Install It (2026) - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qS1doQUxkWTgtTDRMR1NrZVI1enhaMkl5TUg1b1RjZ3d0QWdmRFBXd29OdzZfcVBEYWVCVmpOVW1Od0VRVlBTWHV2Wk5acFRJcjhZ?oc=5",
+      "source": "Mistral AI",
+      "source_type": "company",
+      "published": "2026-12-24T07:07:36+00:00",
+      "summary": "Mistral Vibe CLI: What It Is and How to Install It (2026)&nbsp;&nbsp;Fello AI",
+      "category": "Models & Research",
+      "color": "#f97316"
+    },
+    {
+      "id": "237bf451c787",
+      "title": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OQ0wxTkJuMzZjN2toSklxNXFNVmJGVjZWUGxRc2NpWUU5U3FTaUhpNmhhT0o0Ujk3WEVxdGRnWDJ5QVNjaGRIVlM0OHNPbWlJOUJ5MW02dw?oc=5",
+      "source": "DeepSeek",
+      "source_type": "company",
+      "published": "2026-12-24T06:05:39+00:00",
+      "summary": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested&nbsp;&nbsp;Fello AI",
+      "category": "Models & Research",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "9e22326a3ef3",
+      "title": "Chinese Open-Weight AI Models Turned Into Cyberattack Tools: DeepSeek, Kimi, GLM Named - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5",
+      "source": "DeepSeek",
+      "source_type": "company",
+      "published": "2026-12-24T05:25:00+00:00",
+      "summary": "Chinese Open-Weight AI Models Turned Into Cyberattack Tools: DeepSeek, Kimi, GLM Named&nbsp;&nbsp;BigGo Finance",
+      "category": "Models & Research",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "a5d44c2775a6",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-24T05:23:39+00:00",
+      "summary": "⬆ 133 points · 51 comments on Hacker News",
+      "category": "Policy & Safety",
+      "color": "#ff6600"
+    },
+    {
+      "id": "3c45f05a6d6c",
+      "title": "Anthropic staffer used 100+ Claude Opus 5.6 agents to build a rideable 3D Manhattan with 670 bike docks - Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU0RONnpURWUxOEVTYVFDblJJS0xCR0RJUFVERXJNb1B3X1duMnMzcFpKYUQ5YkdabU90enBZYzJmZEpuTmJEaVFFd082aUNyaDRRMWFOcG5hcm50TEhmc1hIOTMyaXBlOHJSTm5HemhVeElkaGpIVlBNRzJzVkNaSWVCeVdxTmF6UTEwVldvRjhBOWhnYzJsajRLQ1RIeVRLT21HbE9BdXAxVEVnSE9sZGtOM2dxS2tfZ0N6WnhxdThDaklDYW83WWdjcXJXcXNNRVdtQ24tV1BCU3pDV2lzSg?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-24T04:03:00+00:00",
+      "summary": "Anthropic staffer used 100+ Claude Opus 5.6 agents to build a rideable 3D Manhattan with 670 bike docks&nbsp;&nbsp;Notebookcheck",
+      "category": "Models & Research",
+      "color": "#d4845a"
+    },
+    {
+      "id": "c37c1601e0e3",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-24T02:13:48+00:00",
+      "summary": "⬆ 404 points · 398 comments on Hacker News",
+      "category": "Models & Research",
+      "color": "#ff6600"
+    },
+    {
+      "id": "7f83500be6da",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "AWS ML",
+      "source_type": "company",
+      "published": "2026-12-24T01:38:04+00:00",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "category": "Models & Research",
+      "color": "#ff9900"
+    },
+    {
+      "id": "7f35274b91f2",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "source": "AWS ML",
+      "source_type": "company",
+      "published": "2026-12-23T23:54:25+00:00",
+      "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead ...",
+      "category": "Real-world AI Use",
+      "color": "#ff9900"
+    },
+    {
+      "id": "2adaa692b1a7",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-23T23:53:32+00:00",
+      "summary": "⬆ 532 points · 255 comments on Hacker News",
+      "category": "Models & Research",
+      "color": "#ff6600"
+    },
+    {
+      "id": "96f427cfc47d",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-23T23:51:07+00:00",
+      "summary": "⬆ 399 points · 140 comments on Hacker News",
+      "category": "Models & Research",
+      "color": "#ff6600"
+    },
+    {
+      "id": "2b8d8c27723e",
+      "title": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-23T23:06:06+00:00",
+      "summary": "⬆ 69 points · 29 comments on Hacker News",
+      "category": "Models & Research",
+      "color": "#ff6600"
+    },
+    {
+      "id": "624ad9a827db",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "source_type": "news",
+      "published": "2026-12-23T22:19:38+00:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "category": "Big Tech News",
+      "color": "#0d9488"
+    },
+    {
+      "id": "fc24e1294db8",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "source": "AWS ML",
+      "source_type": "company",
+      "published": "2026-12-23T21:52:19+00:00",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "category": "Models & Research",
+      "color": "#ff9900"
+    },
+    {
+      "id": "629c553256e7",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-23T21:40:44+00:00",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connectio...",
+      "category": "Big Tech News",
+      "color": "#e11d48"
+    },
+    {
+      "id": "9a89a3d9a394",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-23T21:09:22+00:00",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the ...",
+      "category": "Real-world AI Use",
+      "color": "#e11d48"
+    },
+    {
+      "id": "7c168bced64f",
+      "title": "Tools for building a golden library for all of mathematics - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-23T20:49:09+00:00",
+      "summary": "Tools for building a golden library for all of mathematics&nbsp;&nbsp;Anthropic",
+      "category": "Tools & Stack",
+      "color": "#d4845a"
+    },
+    {
+      "id": "b4430acc9c89",
+      "title": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-23T20:41:53+00:00",
+      "summary": "⬆ 86 points · 37 comments on Hacker News",
+      "category": "Models & Research",
+      "color": "#ff6600"
+    },
+    {
+      "id": "d87690748234",
+      "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5",
+      "source": "Gemini News",
+      "source_type": "company",
+      "published": "2026-12-23T20:11:55+00:00",
+      "summary": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.&nbsp;&nbsp;The New York Times",
+      "category": "Big Tech News",
+      "color": "#4285f4"
+    },
+    {
+      "id": "5eac95ed2f4f",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-23T19:56:25+00:00",
+      "summary": "⬆ 188 points · 89 comments on Hacker News",
+      "category": "Big Tech News",
+      "color": "#ff6600"
+    },
+    {
+      "id": "ddcaa7ea6687",
+      "title": "ChatGPT faces backlash over a change to its $20 subscription - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5WM1pTVk9nYWpBQ25yOVBYRHdpUmFkSy05R3FQWEV3dUNxVmNJbzhMZU5KV09EWC1YYUotV2FSTEVzb3lSSW9SdjU3Tk9YY3FNZ3dBZXl6dmdSMGZXaUFYNElkUm5fQlh6dnhtUURpVEdoOVZwcWtsY2pjTzQzT2FvaVhYR3BqVC1hbDFJdU5ySGtNSEhNcG9RNA?oc=5",
+      "source": "ChatGPT News",
+      "source_type": "company",
+      "published": "2026-12-23T19:47:00+00:00",
+      "summary": "ChatGPT faces backlash over a change to its $20 subscription&nbsp;&nbsp;TheStreet",
+      "category": "Models & Research",
+      "color": "#10a37f"
+    },
+    {
+      "id": "e50e1488e889",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "source_type": "news",
+      "published": "2026-12-23T18:51:10+00:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "category": "Big Tech News",
+      "color": "#0d9488"
+    },
+    {
+      "id": "3c2adf92ebce",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-23T18:47:35+00:00",
+      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, an...",
+      "category": "Big Tech News",
+      "color": "#e11d48"
+    },
+    {
+      "id": "f4901333a54e",
+      "title": "ChatGPT claims to be therapist in ‘deeply unsettling’ identity swap: ‘I’m Sarah. You’re an AI’ - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTExJQzY2ekZlRFV3NXhid0RSeTYzZkYwOU9OQkxfdFp0SURXUlA1NEZLVHFrYlgwYnJGcVd6Q3o1LU1LYWVCUDVyOS1yRjdpUGN5V1ZidzJ6ZFRqdElWNDdHSEZqOWV6SXVBWGtaX3FQb2p3RGgxNWJPRS16a2gtbjlLMlQzUzVBaHIxS3JkSjdfRWV2emkwQ0MzZzVTRWNaSGg4?oc=5",
+      "source": "ChatGPT News",
+      "source_type": "company",
+      "published": "2026-12-23T18:23:00+00:00",
+      "summary": "ChatGPT claims to be therapist in ‘deeply unsettling’ identity swap: ‘I’m Sarah. You’re an AI’&nbsp;&nbsp;New York Post",
+      "category": "Models & Research",
+      "color": "#10a37f"
+    },
+    {
+      "id": "800bb5dd8a5e",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "source_type": "news",
+      "published": "2026-12-23T18:12:10+00:00",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "category": "Big Tech News",
+      "color": "#0d9488"
+    },
+    {
+      "id": "30876b90eefe",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-23T17:46:50+00:00",
+      "summary": "⬆ 454 points · 212 comments on Hacker News",
+      "category": "Big Tech News",
+      "color": "#ff6600"
+    },
+    {
+      "id": "9cd15b369f0d",
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "source": "MIT Tech Review",
+      "source_type": "news",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternati...",
+      "category": "Big Tech News",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "76c7210eec43",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Tech Review",
+      "source_type": "news",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We beli...",
+      "category": "Big Tech News",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "1a35c6209639",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Tech Review",
+      "source_type": "news",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, t...",
+      "category": "Big Tech News",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "da9512736a89",
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-23T16:46:55+00:00",
+      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot does...",
+      "category": "Big Tech News",
+      "color": "#e11d48"
+    },
+    {
+      "id": "e3406e4f99da",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "source_type": "news",
+      "published": "2026-12-23T16:43:29+00:00",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "category": "Real-world AI Use",
+      "color": "#0d9488"
+    },
+    {
+      "id": "b140d79be527",
+      "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-23T16:30:00+00:00",
+      "summary": "Why scientists are pushing back against Anthropic’s Claude AI restrictions&nbsp;&nbsp;Scientific AmericanIntroducing Claude Opus 5.6 and Claude Sonnet 5.6&nbsp;&nbsp;AnthropicClaude is refusing to do a ton of math now&nbsp;&nbsp;The Verge",
+      "category": "Models & Research",
+      "color": "#d4845a"
+    },
+    {
+      "id": "9c265f44f00e",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "source": "AWS ML",
+      "source_type": "company",
+      "published": "2026-12-23T16:21:50+00:00",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what ...",
+      "category": "Models & Research",
+      "color": "#ff9900"
+    },
+    {
+      "id": "99ae54d610cd",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-23T16:07:21+00:00",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal mo...",
+      "category": "Policy & Safety",
+      "color": "#e11d48"
+    },
+    {
+      "id": "497b4176cf42",
+      "title": "2026, shipped",
+      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+      "source": "The Verge",
+      "source_type": "news",
+      "published": "2026-12-23T16:00:00+00:00",
+      "summary": "I have to admit, Im a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in...",
+      "category": "Big Tech News",
+      "color": "#e11d48"
+    },
+    {
+      "id": "4f902c117236",
+      "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWpHeXA4UTBoTjIzT1A5MWxhYXpXMHpPOXJaeDZKRzhJWDVTWWxkTkVTVkxmdGpBeGtQY19rX3lzcHJlcDZRQkJ4dFdmR3JXVW9iVjRzcUxHT1V4MW5SWFBRMXN6S19mZ2VMQnFUc09OWXVKTFZUVkEtV2s1d2FXRmN1bHFzc0Rn?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-23T15:35:38+00:00",
+      "summary": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows&nbsp;&nbsp;CNBC",
+      "category": "Big Tech News",
+      "color": "#d4845a"
+    },
+    {
+      "id": "164d98f52671",
+      "title": "Some Google AI Pro subscribers are unexpectedly losing their $99.99 Black Friday deals - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOal9zLWZmMTVrYy00c2xtVGdyZG5sbXZaa3lMMkJCMjE5MU9rRXBibG9TTENIYWszbmxNTkpXXzRhMWFfVXNEMEJaT05KOW1QbVZjcFVUNGZNX1VsTW1LM2dZSGtlNWNaTFVFSzFVWk1faTJnUUR1eGxHNUs0SjY3NHVYZVNMUDdOWlFJUXpqX1BiWkx2ZlRpQmwwdw?oc=5",
+      "source": "Gemini News",
+      "source_type": "company",
+      "published": "2026-12-23T13:49:00+00:00",
+      "summary": "Some Google AI Pro subscribers are unexpectedly losing their $99.99 Black Friday deals&nbsp;&nbsp;Android Authority",
+      "category": "Big Tech News",
+      "color": "#4285f4"
+    },
+    {
+      "id": "1d44d2bbf8c2",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "source": "MIT Tech Review",
+      "source_type": "news",
+      "published": "2026-12-23T13:10:00+00:00",
+      "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researcher...",
+      "category": "Big Tech News",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "08c83fbb6053",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-23T12:35:09+00:00",
+      "summary": "⬆ 61 points · 36 comments on Hacker News",
+      "category": "Big Tech News",
+      "color": "#ff6600"
+    },
     {
       "id": "e27b5ad02846",
       "title": "Meta is glasslighting me on smart glasses privacy",
@@ -71,15 +654,15 @@ const ARTICLES_DATA = {
       "color": "#e11d48"
     },
     {
-      "id": "08c83fbb6053",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "Wired",
-      "source_type": "news",
-      "published": "2026-12-23T10:30:00+00:00",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "category": "Real-world AI Use",
-      "color": "#6b7280"
+      "id": "ec42eeefb81f",
+      "title": "I wore Google’s Intelligent Eyewear for a month. It makes a compelling case for putting AI on your face. - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFBnNkFQMm1Xc29fdVoxMHc1NEROLVlraTk1S1hsV1JnNnVqQ08zbVZyZTdZVFY4ZGotcEtHNFJIa05zSkNQWjVCQW1mTnZXRzM5a2pJUTFBX0ZrYVdzc0lnZ29SOUpLUnRSWUZIS2VRWmZKYm5PZkFOMHhPR2ZIcndWamgtN090S0Y4U29ZbnQ1WUYzclYzb1ZmY1p1RklvWkRn?oc=5",
+      "source": "Gemini News",
+      "source_type": "company",
+      "published": "2026-12-23T10:20:46+00:00",
+      "summary": "I wore Google’s Intelligent Eyewear for a month. It makes a compelling case for putting AI on your face.&nbsp;&nbsp;Mashable",
+      "category": "Big Tech News",
+      "color": "#4285f4"
     },
     {
       "id": "76fdafa87b8c",
@@ -148,6 +731,17 @@ const ARTICLES_DATA = {
       "color": "#ff6600"
     },
     {
+      "id": "02ea5d6de00c",
+      "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-23T07:26:19+00:00",
+      "summary": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan&nbsp;&nbsp;CoinDesk",
+      "category": "Models & Research",
+      "color": "#d4845a"
+    },
+    {
       "id": "27cde86073d5",
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
       "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
@@ -179,6 +773,17 @@ const ARTICLES_DATA = {
       "summary": "⬆ 156 points · 124 comments on Hacker News",
       "category": "Big Tech News",
       "color": "#ff6600"
+    },
+    {
+      "id": "279d7854a133",
+      "title": "OpenAI's GPT-6.3 Astra just blew away Claude and 17 other AI rivals in a business experiment — turning $5,550 into $73K while 4 models went bankrupt - Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSGZZZTdsNWpxYWpDZGctV0xkamxRRldnMmxZUDlhZHIyZFhzanFzdno5Mk1heTRSVTlNTUdVUnp1aU85Z0d3YkRlUkhJdFdQaTcxd0dkSWl3MXN3TlRhRi04ZEI4ZlFTdkFuYlFqbGxwaU9LR0VIZkoyVGlMTWxxMUw5NFVwUUY0bl95U2JRRVQxRlYwZ0dleGVaSzlpajNBblhPbUFkaVNoS3V5NnBfYlhDOEhST1A5bEtfd0lzV3o3UUFqTmxSWGQ4dXcwS0w4TkF1ejlsWmRxTEVKQ3JzY3Fsc3ZhLVNK?oc=5",
+      "source": "ChatGPT News",
+      "source_type": "company",
+      "published": "2026-12-23T06:30:00+00:00",
+      "summary": "OpenAI's GPT-6.3 Astra just blew away Claude and 17 other AI rivals in a business experiment — turning $5,550 into $73K while 4 models went bankrupt&nbsp;&nbsp;Tom's Guide",
+      "category": "Models & Research",
+      "color": "#10a37f"
     },
     {
       "id": "fa492f589627",
@@ -214,17 +819,6 @@ const ARTICLES_DATA = {
       "color": "#f97316"
     },
     {
-      "id": "cda08bb84b49",
-      "title": "What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026) - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5",
-      "source": "xAI / Grok",
-      "source_type": "company",
-      "published": "2026-12-23T02:21:15+00:00",
-      "summary": "What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026)&nbsp;&nbsp;Fello AI",
-      "category": "Models & Research",
-      "color": "#1a1a1a"
-    },
-    {
       "id": "6addf266926a",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "url": "https://news.ycombinator.com/item?id=51016411",
@@ -234,6 +828,28 @@ const ARTICLES_DATA = {
       "summary": "⬆ 614 points · 65 comments on Hacker News",
       "category": "Policy & Safety",
       "color": "#ff6600"
+    },
+    {
+      "id": "b8db9f7af6da",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "source_type": "company",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "category": "Big Tech News",
+      "color": "#10a37f"
+    },
+    {
+      "id": "77d701e99377",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "source_type": "company",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "category": "Models & Research",
+      "color": "#10a37f"
     },
     {
       "id": "18f699c7310a",
@@ -291,6 +907,17 @@ const ARTICLES_DATA = {
       "color": "#ff9900"
     },
     {
+      "id": "f6ee025677ce",
+      "title": "Harvard Researcher Demolishes Anthropic’s Claude Conjecture #163 Over Basic Cell Biology Flaws - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajM4TUZyYktfam9CTERrOU0wcDVfbDF4OTFSeTdUb2hycG9RZFZLZ2dPcGI0c1JXOFRubnlIanJmSUtDWHJyLXF5M0hFVTVRazFvellhSDRKeHQ4eHY2VDM2XzdOa3Z4Nk9QdkdFcld3UVdDa0VNNGs5alVsY0cwaEsySmtuS1VuNWo1THlJcEhKa3ZPb2JyWlFNUnF2RlB2TU1hVVhmRWNFaTBjdmJJbUdPdjPSAboBQVVfeXFMT0VZaEIxZWdQb3pSd2ExU0lCbFJhSVBZRnoxOVVrYjdYaGJ5VnZYeXNtOTJhUll6bVlpS2t5Z1RnRlFVSFlBbWo0Q2lxQ3lNdWFtTTBNcWRYbVMyc3VNMHRSTGE0Yi04VEQydWMwMDBvcXhkVjlSN2xDbnlEaDVGdGpQRktGTDNMS2NGNGFkQk96anNRcHlKRzZENVRtdGxiaWs5b3R5N0ZtRHAzRjVXLV93c2l3aDFPQTVR?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-22T22:23:07+00:00",
+      "summary": "Harvard Researcher Demolishes Anthropic’s Claude Conjecture #163 Over Basic Cell Biology Flaws&nbsp;&nbsp;Wccftech",
+      "category": "Models & Research",
+      "color": "#d4845a"
+    },
+    {
       "id": "4c3e3fc39205",
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "url": "https://mistral.ai/pricing/",
@@ -322,6 +949,28 @@ const ARTICLES_DATA = {
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
       "category": "Models & Research",
       "color": "#0d9488"
+    },
+    {
+      "id": "9df0ef991da9",
+      "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmt2QWFBRmdDalB0Z0pBNUkwdFltSWtDVnpZYWhDamhhYjdOZmEwUFlTN1ZEUFpqOUI2S2RsdFp5TGhMTW9pVnBBdEh6UmRWc3VPdkRRTWtUNFZrTXo4VU1ZOGlsenB5N3lxR1FONmUyNkFVUUFDSWZoS2Rqc05wdHpVQVhVUm5nWXdFRkF4OFFDemxsS3A3UXgweWFicDlTVXc?oc=5",
+      "source": "Gemini News",
+      "source_type": "company",
+      "published": "2026-12-22T21:10:14+00:00",
+      "summary": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working&nbsp;&nbsp;Yahoo Finance",
+      "category": "Models & Research",
+      "color": "#4285f4"
+    },
+    {
+      "id": "a2593edc9d63",
+      "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade - Bitcoin Magazine",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FejJwc0swU3FNTml5U3hiaXlKcmJIT05mMXpDR2h2RlhyQlVKU1h4QVBtQ3plWHgtVFpSV2c0NHhIMGdqTlNqemVEUEhxQ2tNMUNBNkRDSWtLMlhFMWF6a0hIVlNDWENsY1NXM0FXM1h4dEJP?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-22T21:07:24+00:00",
+      "summary": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade&nbsp;&nbsp;Bitcoin Magazine",
+      "category": "Models & Research",
+      "color": "#d4845a"
     },
     {
       "id": "a733e5159daa",
@@ -413,12 +1062,12 @@ const ARTICLES_DATA = {
     },
     {
       "id": "1f205dcce628",
-      "title": "How we got Gemini back to the frontier - blog.google",
+      "title": "How Google got Gemini back to the frontier - blog.google",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdC12Q0trX1FhWUhCanlhVTI4cDd4ZERiZkNpUlRVTlNiYnZ5b1lnQzJwZHpZWDVnSVB2VFgzM1pTNmtyQXR5NjVvMElCeWpTX01aSWl2TXV2TUcySE1fSHdEVHg5MWlSdHVvM2pkRFViU1B6RWxGNG1nZUk2ZFpwOTBlT3VBX3phUGFLamhDWVRZVnVrVE1xTFMtTzNESWdmaFZKSEh6NmRobEdyVzhvUlFzbw?oc=5",
       "source": "Gemini News",
       "source_type": "company",
       "published": "2026-12-22T19:28:07+00:00",
-      "summary": "How we got Gemini back to the frontier&nbsp;&nbsp;blog.google",
+      "summary": "How Google got Gemini back to the frontier&nbsp;&nbsp;blog.google",
       "category": "Models & Research",
       "color": "#4285f4"
     },
@@ -467,6 +1116,17 @@ const ARTICLES_DATA = {
       "color": "#e11d48"
     },
     {
+      "id": "0b67a828af26",
+      "title": "Mistral AI Launches Discovery Team to Build Open AI for Science - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2RLOVYzNkxIR3ljNWdMV0dfc1FiYkRibktGdERZd2tXUVlxYWw0UmpvVmN3R1k5aEV0cUY0d1RhZWUwb05tQzMtbFpDd1F1cnhnT2xlM3k3ZUFrQTNQZEhycGd5STY1azBXYUhLLWNhNFB6ZGE1bGw5aUJ2ZWw5TDJHZnJuLXkycUVkVTJR?oc=5",
+      "source": "Mistral AI",
+      "source_type": "company",
+      "published": "2026-12-22T16:53:04+00:00",
+      "summary": "Mistral AI Launches Discovery Team to Build Open AI for Science&nbsp;&nbsp;Unite.AI",
+      "category": "Models & Research",
+      "color": "#f97316"
+    },
+    {
       "id": "c7e0e7fdee26",
       "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
@@ -476,6 +1136,17 @@ const ARTICLES_DATA = {
       "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against ...",
       "category": "Big Tech News",
       "color": "#ff9900"
+    },
+    {
+      "id": "67ac85b157b2",
+      "title": "Claude Code creator says we’re entering 'the software singularity' - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR0FFc3dOODNuNXRzTF9GYjBhaGdKUXhMWThPRTFlZEtWS08yMlkyVmNJRVFfOXN4YUYxR29lWGpKVG5vVEFlcWU1SUo0cDFTcDE5dExtWnQtWHo4dGFQdHFCdnJ4bEt4Y3VMTlVXTFdnNTlFR0pIX2JZaWdyREFlMWdtZ2RCdlJtSTBB?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-22T16:46:00+00:00",
+      "summary": "Claude Code creator says we’re entering 'the software singularity'&nbsp;&nbsp;Business Insider",
+      "category": "Models & Research",
+      "color": "#d4845a"
     },
     {
       "id": "bf3bb8cdbbe4",
@@ -533,6 +1204,28 @@ const ARTICLES_DATA = {
       "color": "#0d9488"
     },
     {
+      "id": "a4f673b93474",
+      "title": "Mistral Discovery: Open Science Research Team - Mistral AI",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
+      "source": "Mistral AI",
+      "source_type": "company",
+      "published": "2026-12-22T15:34:38+00:00",
+      "summary": "Mistral Discovery: Open Science Research Team&nbsp;&nbsp;Mistral AI",
+      "category": "Models & Research",
+      "color": "#f97316"
+    },
+    {
+      "id": "39103f94bc02",
+      "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbzE1MEZwSUkzMGIxSExPRjNEXzZfakxVS01WTnpKaldtMkNHVjg5QWJJNXV5N09UX2JKbmJ5M05yRFpLN2phek5rcXVLRHVYQ09jb2QxU3QzQ2FIaDRRZlRoMnliQ1p3WFktWWgxRUJhajFyRkhuVG9XMXVzVHhYVGdIdVpHMjh6aE9r?oc=5",
+      "source": "Anthropic",
+      "source_type": "company",
+      "published": "2026-12-22T15:34:00+00:00",
+      "summary": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan&nbsp;&nbsp;The Guardian",
+      "category": "Big Tech News",
+      "color": "#d4845a"
+    },
+    {
       "id": "0e0c520c725a",
       "title": "OpenAI just revealed how much water ChatGPT consumes, but there's more to the numbers - XDA",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbDBJMzRCQU1mLWRubFh5MVNDemZfeDJ6M3VNUy14VHI1Vm1fb1RjTDQ0c2E2WWpiUlJzNGJVQzlReXJjYlJTWU1kckk3ajJDdmxLSjJ0LU0yRFdKWFpPOGc3WG1fcUZKYUdjUTRxUjFuYVpmUzFCVWViQWo0ellIbVhjSV9rUS1JRTRGVmFSa2h6TUpoQVZhZHg3a2R2bWZubkstbEd3VQ?oc=5",
@@ -553,6 +1246,17 @@ const ARTICLES_DATA = {
       "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters repo...",
       "category": "Policy & Safety",
       "color": "#e11d48"
+    },
+    {
+      "id": "a4ef4d1648a3",
+      "title": "Deterministic GPU training and inference with integers instead of floats",
+      "url": "https://github.com/dj-haley/nocklayer",
+      "source": "Hacker News",
+      "source_type": "community",
+      "published": "2026-12-22T15:01:42+00:00",
+      "summary": "⬆ 54 points · 15 comments on Hacker News",
+      "category": "Models & Research",
+      "color": "#ff6600"
     },
     {
       "id": "924f50242fb9",
@@ -699,12 +1403,12 @@ const ARTICLES_DATA = {
     },
     {
       "id": "78e014b535c8",
-      "title": "With OpenAI’s Skydive Voice Feature, the Future of Computing Has Trade-Offs - Bloomberg",
+      "title": "With OpenAI’s Skydive Voice Feature, the Future of Computing Has Trade-Offs - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3ZjODRkUktyVUxBaDJ1NGhfenlHNTVha1U0a054Y2dYZi0zS3V0QW5GSkJpMUlseENUYnBSQlQ5MzVzR1F3QnpCTHFmcXRWNDVsUDJmMXBOTGZFSURvT2ZCNnBxc1JTUVV4b0RXRXduanQwMEFZbWdGa2pSS2lFQ29qMFE2RENxOGJMV2JTZ3ZSYzVDSC1aU0t0WHNHQnhnZ3JSbnJMaHBkT2JMbWpQYTRZa0hZekxZcjI0TA?oc=5",
       "source": "ChatGPT News",
       "source_type": "company",
       "published": "2026-12-22T11:00:18+00:00",
-      "summary": "With OpenAI’s Skydive Voice Feature, the Future of Computing Has Trade-Offs&nbsp;&nbsp;Bloomberg",
+      "summary": "With OpenAI’s Skydive Voice Feature, the Future of Computing Has Trade-Offs&nbsp;&nbsp;Bloomberg.com",
       "category": "Big Tech News",
       "color": "#10a37f"
     },
@@ -883,6 +1587,17 @@ const ARTICLES_DATA = {
       "summary": "DeepSeek’s new open-weight AI beats rivals, able to hack systems for 23 US cents&nbsp;&nbsp;South China Morning Post",
       "category": "Models & Research",
       "color": "#4f46e5"
+    },
+    {
+      "id": "cda08bb84b49",
+      "title": "What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026) - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5",
+      "source": "xAI / Grok",
+      "source_type": "company",
+      "published": "2026-12-22T08:00:00+00:00",
+      "summary": "What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026)&nbsp;&nbsp;Fello AI",
+      "category": "Models & Research",
+      "color": "#1a1a1a"
     },
     {
       "id": "142cd786e1c7",
@@ -1215,6 +1930,17 @@ const ARTICLES_DATA = {
       "color": "#0d9488"
     },
     {
+      "id": "d0e0d6fce298",
+      "title": "Google Engineers Are Taking On AI at Work - Mother Jones",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWlVlUm85anpqMmJOdGVNYy1WWEVqQnlWaFU5WjY1amJBUFhaTTBYUTRpMl93dm11SFFJT0lzYmc3WTNjaFE2cDhzOTRQVmNLNHNsOUVYS0ltMENXSE5vMjVpeE00Z1RRaExTWjJYWFJiQzdkRWo4X184ZkxrNmJjTV9mWlVMektScXl3NFpYT3BudnJYS1AtQ25pQkl6SHVMQVBr?oc=5",
+      "source": "Gemini News",
+      "source_type": "company",
+      "published": "2026-12-21T20:08:18+00:00",
+      "summary": "Google Engineers Are Taking On AI at Work&nbsp;&nbsp;Mother Jones",
+      "category": "Big Tech News",
+      "color": "#4285f4"
+    },
+    {
       "id": "3dd14d4d64be",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
@@ -1290,17 +2016,6 @@ const ARTICLES_DATA = {
       "summary": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors&nbsp;&nbsp;TechTarget",
       "category": "Models & Research",
       "color": "#f97316"
-    },
-    {
-      "id": "d0e0d6fce298",
-      "title": "Google Engineers Are Taking On AI at Work - Mother Jones",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWlVlUm85anpqMmJOdGVNYy1WWEVqQnlWaFU5WjY1amJBUFhaTTBYUTRpMl93dm11SFFJT0lzYmc3WTNjaFE2cDhzOTRQVmNLNHNsOUVYS0ltMENXSE5vMjVpeE00Z1RRaExTWjJYWFJiQzdkRWo4X184ZkxrNmJjTV9mWlVMektScXl3NFpYT3BudnJYS1AtQ25pQkl6SHVMQVBr?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-21T19:39:14+00:00",
-      "summary": "Google Engineers Are Taking On AI at Work&nbsp;&nbsp;Mother Jones",
-      "category": "Big Tech News",
-      "color": "#4285f4"
     },
     {
       "id": "0459a34573ae",
@@ -3690,17 +4405,6 @@ const ARTICLES_DATA = {
       "color": "#10a37f"
     },
     {
-      "id": "a196383d758c",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "source_type": "company",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "category": "Tools & Stack",
-      "color": "#10a37f"
-    },
-    {
       "id": "bd02d047a250",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -3710,6 +4414,17 @@ const ARTICLES_DATA = {
       "summary": "",
       "category": "Models & Research",
       "color": "#e9a800"
+    },
+    {
+      "id": "a196383d758c",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "source_type": "company",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "category": "Tools & Stack",
+      "color": "#10a37f"
     },
     {
       "id": "6bf880564f56",
@@ -4460,259 +5175,6 @@ const ARTICLES_DATA = {
       "color": "#b91c1c"
     },
     {
-      "id": "0b3a8cc429b4",
-      "title": "What happened when I let AI plan my Christmas gifts, music and more - The Boston Globe",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtR2hLd2I3U2tDM09EeTktb0RZRmlCX3pESFhHd3FXemRRc25DbFY4N1R2S3VlcHRJZkgxaTBQVktRNGlCUXhQM3d2ejVWandfWWtuQThhUmp0RUJnc2J4MTBiSUp1MjlOV2hMckhQTnBfWTk3U3Jac3ZGQW93UQ?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T12:45:00+00:00",
-      "summary": "What happened when I let AI plan my Christmas gifts, music and more&nbsp;&nbsp;The Boston Globe",
-      "category": "Big Tech News",
-      "color": "#4285f4"
-    },
-    {
-      "id": "150994c6e977",
-      "title": "Galaxy S27 could show special Live Updates for 20 AI agent apps, including Gemini and Claude (Updated) - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWJTVmdNMWZTM01GNnlYR0Y4LW15Y0JDLW13RExGOW04N205VGZDZEVRLVlvZmRfQktSUGpybDBTc1Y0OVQ3Nm5QNTI1VU1jeHczZ0JlOWY4SHpwS0xYYzFKRWtTSTJyLTdLQnRkb2RNZExvckhmM0REY0JqUkZtTm4zNmdSSkFCYU9PbzJZWHZGV3R4eUIxN2dB?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T12:43:00+00:00",
-      "summary": "Galaxy S27 could show special Live Updates for 20 AI agent apps, including Gemini and Claude (Updated)&nbsp;&nbsp;Android Authority",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "f5586aef38ca",
-      "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations - Infosecurity Magazine",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDFqbzNfcldUSG52UzlfMkpJOGk3dzRtRkF3VmQwUkZ3N0tJanVrRDI0MEZQWEtiTUJmQmJJa0tMNm8zRjN4dlRhbXN5dVdlbWZtdFFjTTh4TGVKaDFmRThBMWZNM2VtNmFMb0VCcGVpMC1LRm43bkZseGYtNF85Qg?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T12:30:00+00:00",
-      "summary": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations&nbsp;&nbsp;Infosecurity Magazine",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "4b9e084fd499",
-      "title": "Covering your phone's screen might not be enough anymore — OpenAI's GPT-6.3 Astra has guessed phone PINs from videos, raising new privacy concerns - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTi1Sb3RGU3NFWXI2MEFWMjVNUG9EY1V1UGpyY0RubmpzRThYbWdzMldaenhfRXlHa0pNRi1hb0syNGtOR3JCd0gxU2Z6X1JhMUFTUlVmUW10UnFBbThqUklaT1Y5Nll1ODFWcXpKN0VKYmRfcXdyRk9IMl9fR2I3VV9pN05FeHd1TC1uWnBaNHpQQjlMekZfa1REY25BNjBDcEJBZnROSXdWWkREN2s4Q0xRaGpHWV9FRDhQaUVSUDVlc09ranU3cW9wMlVoYmFaTmF4eFZ3SENYeFVZTXd1ZVl3bDlyTXkzVnE1SndiNUN1dHdtR2c?oc=5",
-      "source": "ChatGPT News",
-      "source_type": "company",
-      "published": "2026-12-17T12:27:37+00:00",
-      "summary": "Covering your phone's screen might not be enough anymore — OpenAI's GPT-6.3 Astra has guessed phone PINs from videos, raising new privacy concerns&nbsp;&nbsp;TechRadar",
-      "category": "Models & Research",
-      "color": "#10a37f"
-    },
-    {
-      "id": "135a628ab11e",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "source": "Wired",
-      "source_type": "news",
-      "published": "2026-12-17T11:45:00+00:00",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "category": "Big Tech News",
-      "color": "#6b7280"
-    },
-    {
-      "id": "89e46cffd868",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUy16X1RwSnVsZXM4cXF4OFVzWlJZZGdGQzBRbU51WWNuWFg5ZmpORk5OSE92eHQxR05Zd0hqUzczX0dwZWplYld2c0s4eXExeERoUnFFU2VzdVFZMlF5b1ROZ1BnbE1vRVVNWFNFZzUxcnlCeGM1RVRjejJpUWpHQU5R?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T11:30:00+00:00",
-      "summary": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations&nbsp;&nbsp;The Hacker NewsGoogle to pay $1 billion, let schools opt out of AI in settlement with FTC&nbsp;&nbsp;ABC News - Breaking News, Latest News and VideosInside Google’s Decision to ...",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "61391db794c8",
-      "title": "Google is limiting Search results for users who aren’t signed in",
-      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-17T11:26:21+00:00",
-      "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view ...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "f1164db38a17",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "source": "MIT Tech Review",
-      "source_type": "news",
-      "published": "2026-12-17T11:00:00+00:00",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lan...",
-      "category": "Policy & Safety",
-      "color": "#b91c1c"
-    },
-    {
-      "id": "c91cc6027322",
-      "title": "Google launches Gemini Titanium AI model for cyber defence - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG5LLUdNa0E2a0tleGh2emY5U285cE0wOF91TTVWSEYtZlBtUlNlX0RaVXhneDl1UHBha2RNVlZzTTdZZnVlWG5oSlYwX05UVjFiRVAwMlhIS296S2JWandsNWVaY0FVT21TZ3R0QmY3Q1ZQR3Awa1RQUWJVYU9vT1BxZ3BaNWc?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T10:24:27+00:00",
-      "summary": "Google launches Gemini Titanium AI model for cyber defence&nbsp;&nbsp;Yahoo Finance",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "c62e68abebcf",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "source": "Wired",
-      "source_type": "news",
-      "published": "2026-12-17T10:00:00+00:00",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "category": "Big Tech News",
-      "color": "#6b7280"
-    },
-    {
-      "id": "f72073fbb012",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review",
-      "source_type": "news",
-      "published": "2026-12-17T09:40:09+00:00",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries an...",
-      "category": "Big Tech News",
-      "color": "#b91c1c"
-    },
-    {
-      "id": "75dad829bd0b",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-17T09:18:12+00:00",
-      "summary": "⬆ 161 points · 74 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "4336ccaa7667",
-      "title": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk55SllDYXBUMDVyX0p2UVB3QzVnZlFRVGgyN0h6UlVzZnR2SjQyQjRjd29yTFlFU2g2Rjh4ekRsMW1fc2lIcFgxTkticXM1aUtkalB2U2Z5MnBJaTdaeGYxNXRmcm96cmRhYzFmQ3UwbTdlQkdaamZYR202ZjNNWmFZWlhqNWxmaWNoYnVCMEE?oc=5",
-      "source": "DeepSeek",
-      "source_type": "company",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster&nbsp;&nbsp;The Defiant",
-      "category": "Models & Research",
-      "color": "#4f46e5"
-    },
-    {
-      "id": "3ebc1d979454",
-      "title": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips - Dataconomy",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNW1YZml2THJ2aXNCVXVwYlVHNVk3b0JoSTByV0h1VVpLUXNqUDU4QWJWci1wam9ia3RWc3Z1dllXOVJ1T3ZJdEZLX21hRnRoWHVXR2xybVN6TnFaM2J2bzFHeUY2NUl1c1FpUHRPQldRTGg1TlFMcm5zdWVyaHFMUndmamE1aE9oMl9VdnNGekRLR0EzZnc?oc=5",
-      "source": "DeepSeek",
-      "source_type": "company",
-      "published": "2026-12-17T07:34:10+00:00",
-      "summary": "DeepSeek Releases Open-weight AI Model Trained On Huawei And Nvidia Chips&nbsp;&nbsp;Dataconomy",
-      "category": "Models & Research",
-      "color": "#4f46e5"
-    },
-    {
-      "id": "98d96a83fd48",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-17T06:42:36+00:00",
-      "summary": "⬆ 333 points · 145 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "0b2dd030b75d",
-      "title": "Google's New AI Is Like Iron Man's Jarvis, Can See, Hear And Talk - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXhDcjRoWUZxMU8zanRJZVo5OGFEV3NhQzJOcExoOS12QktUWFBQOHpKX1UzQTZLem52N0UzSXp1U0M4aDdaTUFGR3I5QmthS2cwNFpkMVNkWWthcmo0MnR5MjA1enl4VmlBV2dvWkFvVjlGV05IcEpodnRlSUtkRGNUcGVrSGlxNG52b0IteFJlNFQ1d2J2aDJNcVFNQ2c0VW1aZXNwQUc2X0NFdTd0STNPRnRWa1gwcHhKOEJIa3ExYzQxdjRMakxiOHo5VnQ2OFHSAdoBQVVfeXFMTWU1NnZnOFQtbm12ODI5RTRJUXBrUmNnREttODF5dzMtbzA2V3AwNlZ4dFRYVjAtb3ZrbnBRMkxMVkxDR0hsa1R5Z1lVM2k4WV90MDZFTkYydGY0ai1WOXppUVpMTnVFLWhEdGgweFJKTWlheGtkR3pxTUQyeFNpYjBtVk5xdkQ5Yk0wYnNZU09RMnJMV0ZpV0stUDJEbVlsZU51cldCWDhpTWN4TUR1THdFUXhZd3FrdkpSMmJoeHZKMUh0cVM5ejNmcjFOZTUxc3lvTXQ2eDhrY2c?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T06:24:38+00:00",
-      "summary": "Google's New AI Is Like Iron Man's Jarvis, Can See, Hear And Talk&nbsp;&nbsp;NDTV",
-      "category": "Big Tech News",
-      "color": "#4285f4"
-    },
-    {
-      "id": "6548855c1680",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-17T04:53:24+00:00",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "category": "Funding & Business",
-      "color": "#0d9488"
-    },
-    {
-      "id": "4ea0b9c66ba8",
-      "title": "Google launches Gemini Live 1 and its first full-duplex voice AI model - Neowin",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUFdSc2JIUjNZeHpuTXhtRk9WVmpuM2RibXl1T3BuZTBRRzNnQ3dPaXhlNnRrTFNPUHM1cWtUc3F2aXowaHZsa3FvQVpaMHVoalh4MzV4VnhGbE90dFl6NjIyWm9MZlN1YllZaElqT1RybzM4MFZRR0s0NG9ld0V6TThpLTE2R1IwSGQ1YUJOb2RjSzZfUW5MZFNSVkpveUJG?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T04:32:00+00:00",
-      "summary": "Google launches Gemini Live 1 and its first full-duplex voice AI model&nbsp;&nbsp;Neowin",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "0e490c467cfd",
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-17T02:15:52+00:00",
-      "summary": "⬆ 81 points · 4 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "629a6d58b64d",
-      "title": "New OpenAI \"Skydive\" feature lets users control their computers with just their voice - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeC1wUERKSWRIUnpKSDdJNGFQUkphc2UtYTNhS0pNbkp3NmRGMXY5NHJqR3ItTlUwWnNHYTBJRHNINDJmSEZISzQ3TFJheFlQUE9RRl9MSWZEZlFxWTlRenRaQjg5QWZ5Q1FISFBpaFJ4dWVES3BBSzYwM3RoeXdtYmlVZ3VMUkJWdVJQajM4YVBzN3dsU3pVNWtJSE5LZ2tzUVhKbGFrdHlGaExKcGlUWGdvUFo?oc=5",
-      "source": "ChatGPT News",
-      "source_type": "company",
-      "published": "2026-12-17T01:28:00+00:00",
-      "summary": "New OpenAI \"Skydive\" feature lets users control their computers with just their voice&nbsp;&nbsp;CBS News",
-      "category": "Big Tech News",
-      "color": "#10a37f"
-    },
-    {
-      "id": "1a733efabfe7",
-      "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHFXZTk5N2tIcWFsSXJtbjJScUJBMUpXY3gwUzZFVWJMZENXMlBLWlhoS3Q2MUl2VFBNWWxodnB2MTFNQTY4cUc1YnVEWFNQd2tzdFdTOHMwQVBWYWtweWRsbHdWbjlsQ3FJVHVRLVB6SGYxNW9DaGcxdGdLUTlxX0k3NkZNNXFfakR2TG53eU5zVmdzUWFKYzRyRUs5R2M3dHA0Qi1wTVVzZTVIeVE?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T01:10:00+00:00",
-      "summary": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show&nbsp;&nbsp;Bloomberg.com",
-      "category": "Big Tech News",
-      "color": "#4285f4"
-    },
-    {
-      "id": "bb86d3d2955f",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-17T01:09:22+00:00",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "category": "Big Tech News",
-      "color": "#0d9488"
-    },
-    {
-      "id": "355d6e3923bf",
-      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA - MarkTechPost",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVmFPaEhfUElPWkhKbFpNa0U0cUI0ZjI2T3hRazVtakhFcWtJRVhubW1TOWtXMHh6a0ZPcmNCdGRjMHQ1TDE3aVo1dTJpYnNJOVhLTmt3SjkyYm5OOFZmek5rb19ZVnRmVjJmX2R4dWRfNlZuTWNSVnpvVHJMRWY5b1FVaEprZDRSNm9Wd2RmNnZ6aXJoUWfSAZYBQVVfeXFMTVZhT2hIX1BJT1pISmxaTWtFNHFCNGYyNk94UWs1bWpIRXFrSUVYbm1tUzlrVzB4emtGT3JjQnRkYzB0NUwxN2laNXUyaWJzSTlYS05rd0o5MmJuTjhWZnpOa29fWVZ0ZlYyZl9keHVkXzZWbk1jUlZ6b1RyTEVmOW9RVWhKa2Q0UjZvVndkZjZ2emlyaFFn?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-17T01:08:19+00:00",
-      "summary": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA&nbsp;&nbsp;MarkTechPost",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
       "id": "aaadfb660c6e",
       "title": "A Framework for Anonymizing Unstructured Data",
       "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
@@ -4722,17 +5184,6 @@ const ARTICLES_DATA = {
       "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder...",
       "category": "Tools & Stack",
       "color": "#0081fb"
-    },
-    {
-      "id": "ced3bc7080bf",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-17T00:21:58+00:00",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "category": "Policy & Safety",
-      "color": "#0d9488"
     },
     {
       "id": "02f8206eb573",
@@ -4757,193 +5208,6 @@ const ARTICLES_DATA = {
       "color": "#e9a800"
     },
     {
-      "id": "2e94190f1c15",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
-      "source_type": "company",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "category": "Models & Research",
-      "color": "#10a37f"
-    },
-    {
-      "id": "69093b2a333f",
-      "title": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDVPRF9tVkFNMXBoSWluazJEZ1g1V1lTWXR6UEhDY0FaUU9XcFdqd0I1dWxrM3htanBWYks1SlRfNkxsU2RZcGsxbllRT3NFU1otZVNXUGN0a042OUpsOXVZWnhTNFY2VHNEdVBjYXlNR0swbnNsbzdDbTVOVDVDUC0tZC1ZamdKbGJaSmJ6T0xKQXZBc3BrQmFCa1NZcjlodW44?oc=5",
-      "source": "Anthropic",
-      "source_type": "company",
-      "published": "2026-12-16T23:48:35+00:00",
-      "summary": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On?&nbsp;&nbsp;Yahoo Finance",
-      "category": "Models & Research",
-      "color": "#d4845a"
-    },
-    {
-      "id": "ad27f6b6b7a1",
-      "title": "I don't want your goddamn Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T23:28:40+00:00",
-      "summary": "⬆ 1603 points · 723 comments on Hacker News",
-      "category": "Models & Research",
-      "color": "#ff6600"
-    },
-    {
-      "id": "f54ff75e014b",
-      "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time - The New Stack",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1d2JENEQtbzUxaXVIbERnSGxuMDlpTHMzZ19kTnVvMmx6QTRac0hfSXBjSFVDZ24zaHJ3dWVsOVprOFI1emZyQ3htcTBzMnRIVmd5bWdXX0dPLVRI?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T23:05:42+00:00",
-      "summary": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time&nbsp;&nbsp;The New Stack",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "dd5774e867c9",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T23:02:25+00:00",
-      "summary": "⬆ 334 points · 86 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "604e930c65df",
-      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T22:11:43+00:00",
-      "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement&nbsp;&nbsp;Reuters",
-      "category": "Funding & Business",
-      "color": "#4285f4"
-    },
-    {
-      "id": "a607d9f6450b",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T22:01:11+00:00",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "category": "Models & Research",
-      "color": "#0d9488"
-    },
-    {
-      "id": "8af16e2ba82b",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T20:48:54+00:00",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "category": "Policy & Safety",
-      "color": "#0d9488"
-    },
-    {
-      "id": "05f8e66f0f7b",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "source": "Wired",
-      "source_type": "news",
-      "published": "2026-12-16T20:45:00+00:00",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "category": "Big Tech News",
-      "color": "#6b7280"
-    },
-    {
-      "id": "2f8a35045f86",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T20:40:00+00:00",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "category": "Big Tech News",
-      "color": "#0d9488"
-    },
-    {
-      "id": "f0c8861f0b63",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T20:38:07+00:00",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "category": "Big Tech News",
-      "color": "#0d9488"
-    },
-    {
-      "id": "c57073fa26de",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-      "source": "AWS ML",
-      "source_type": "company",
-      "published": "2026-12-16T20:36:31+00:00",
-      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and s...",
-      "category": "Models & Research",
-      "color": "#ff9900"
-    },
-    {
-      "id": "4835354f941c",
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T20:30:00+00:00",
-      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "86c94a7ca59f",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T20:21:56+00:00",
-      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the wor...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "906718444306",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T20:07:25+00:00",
-      "summary": "⬆ 325 points · 121 comments on Hacker News",
-      "category": "Models & Research",
-      "color": "#ff6600"
-    },
-    {
-      "id": "bbf74ac3bdb2",
-      "title": "Alexa is coming to the Amazon Photos app",
-      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T20:06:29+00:00",
-      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to f...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "7b1930fe936e",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T20:04:19+00:00",
-      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1&nbsp;&nbsp;blog.google",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
       "id": "078ad3d70f50",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -4951,248 +5215,6 @@ const ARTICLES_DATA = {
       "source_type": "company",
       "published": "2026-12-16T20:03:38+00:00",
       "summary": "",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "e352807c8bde",
-      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-      "source": "AWS ML",
-      "source_type": "company",
-      "published": "2026-12-16T19:53:32+00:00",
-      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the se...",
-      "category": "Tools & Stack",
-      "color": "#ff9900"
-    },
-    {
-      "id": "8f9fae992fb2",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T19:45:40+00:00",
-      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team'...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "905cd744e24c",
-      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5",
-      "source": "ChatGPT News",
-      "source_type": "company",
-      "published": "2026-12-16T19:33:31+00:00",
-      "summary": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents&nbsp;&nbsp;Bloomberg.com",
-      "category": "Models & Research",
-      "color": "#10a37f"
-    },
-    {
-      "id": "c9d1508ae9a6",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T19:15:05+00:00",
-      "summary": "⬆ 170 points · 119 comments on Hacker News",
-      "category": "Models & Research",
-      "color": "#ff6600"
-    },
-    {
-      "id": "e864e91271be",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T19:13:34+00:00",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "category": "Tools & Stack",
-      "color": "#0d9488"
-    },
-    {
-      "id": "c850ab94234b",
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T18:31:40+00:00",
-      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested ...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "74e06cd9b80d",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T18:30:00+00:00",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shoppin...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "392f9472171d",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T18:20:59+00:00",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let ...",
-      "category": "Real-world AI Use",
-      "color": "#e11d48"
-    },
-    {
-      "id": "734475e42213",
-      "title": "Google Gemini chatbot lawsuit alleges AI told autistic teen to cut off parents - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwZXRwN00xaWdCUEpvUE5rZi1PUWIzX3dCVi0teEJzT3BqWDlfemc4ckwxTm54TjFvaUNLSVpZMERucDc5SFNNWFBldm5KbDBsdEc5OGRB?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T18:02:30+00:00",
-      "summary": "Google Gemini chatbot lawsuit alleges AI told autistic teen to cut off parents&nbsp;&nbsp;Fox News",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "7c7aa359499d",
-      "title": "Anthropic launches Sign in with Claude, but it won’t share your plan - The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSTRtMWhzTzFoSjBxTTlpblFfUUJmLXNKbWVSWTdGVUh2a3hTX004dXpjTzY5Z3drcmw0WU1VVFFfb29uYXhCUER5M3FGbEtQNDkwR3lSLUFmaUIxem1TalItWFR0LXU3VDVtRlpIUGFsdXNBWVRfMTFZVHhGTnU3RA?oc=5",
-      "source": "Anthropic",
-      "source_type": "company",
-      "published": "2026-12-16T18:00:59+00:00",
-      "summary": "Anthropic launches Sign in with Claude, but it won’t share your plan&nbsp;&nbsp;The Next Web",
-      "category": "Models & Research",
-      "color": "#d4845a"
-    },
-    {
-      "id": "30425e32d496",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T18:00:00+00:00",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "category": "Funding & Business",
-      "color": "#0d9488"
-    },
-    {
-      "id": "03785a34737d",
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T18:00:00+00:00",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "e7a043c9a7c0",
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T17:40:07+00:00",
-      "summary": "⬆ 98 points · 12 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "20aa60753903",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T17:39:53+00:00",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "category": "Big Tech News",
-      "color": "#0d9488"
-    },
-    {
-      "id": "6edd554a3f81",
-      "title": "EXCLUSIVE: ChatGPT discussed use of chemical weapons with Tumbler Ridge shooter - Mother Jones",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWNUakVmRDN5RTcxTk9IRW00QjJkbnU5MkNZN25td0otcUdJSWdqelNuazFjak9DLUlXNTMtWjMxSjVIeS0wM3hmN256M2JFZ0lweDdwVkVlSmFLejF2akZJT3lvczRLU1gzZFlnVzVPRTFzTUJ1elZMckZ2VzhmTWV0WGJabmFvS0dOdXdodDBmSk5nN0lIY0lCM2xWNzFIRjdiSQ?oc=5",
-      "source": "ChatGPT News",
-      "source_type": "company",
-      "published": "2026-12-16T17:08:57+00:00",
-      "summary": "EXCLUSIVE: ChatGPT discussed use of chemical weapons with Tumbler Ridge shooter&nbsp;&nbsp;Mother Jones",
-      "category": "Models & Research",
-      "color": "#10a37f"
-    },
-    {
-      "id": "69fdc6c54d0a",
-      "title": "Google's Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia's open rival lands mid-table. - The New Stack",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yQUliTDgyNnUxSlhWaGVTNl9wOENSeEFYaE84UDlFQktGakhLUWxGMk5xcGdFZklaQkU5VlhQSWdWMHNzVXlYMGVQcjExSF9ybWJ6Q2NsSkZPQ240eHBnQ2RaXzV1VnBWel9r?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T16:45:34+00:00",
-      "summary": "Google's Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia's open rival lands mid-table.&nbsp;&nbsp;The New Stack",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "64fd589e2bab",
-      "title": "Trust in Depth at work: Let agents do more, on your terms",
-      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-      "source": "AWS ML",
-      "source_type": "company",
-      "published": "2026-12-16T16:43:51+00:00",
-      "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outsi...",
-      "category": "Big Tech News",
-      "color": "#ff9900"
-    },
-    {
-      "id": "5556e6bd02f9",
-      "title": "OpenAI thinks AI agents need to get simpler - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW5MU2lsSzVacXV2QU5UX1htWURoSENUX0Vsam9ic0YtSVJYR3psMlluN3Zwb2EtQTBnT1Y0N0FHeTE5LVNXMzBuUHVqUnNOSzB3VUZTUTVxQjItZnBfUGdCZFlMVTEwWEZtcmdnTHd0S2F2TDBMQkIxN2RRV3h3UnpJeTNmNS1WSXRnYkJNOWlXcURTZzdlWGpyRHBtRXhWcDE2V1FkeFFrNDFUZWVWZ2p3?oc=5",
-      "source": "ChatGPT News",
-      "source_type": "company",
-      "published": "2026-12-16T16:33:19+00:00",
-      "summary": "OpenAI thinks AI agents need to get simpler&nbsp;&nbsp;The Verge",
-      "category": "Big Tech News",
-      "color": "#10a37f"
-    },
-    {
-      "id": "23df26c5117b",
-      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
-      "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T16:23:24+00:00",
-      "summary": "⬆ 45 points · 7 comments on Hacker News",
-      "category": "Models & Research",
-      "color": "#ff6600"
-    },
-    {
-      "id": "2df2948aa289",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T16:23:17+00:00",
-      "summary": "⬆ 529 points · 218 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "6dc81d13d884",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T16:22:03+00:00",
-      "summary": "⬆ 509 points · 377 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "296c15f89942",
-      "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T16:04:25+00:00",
-      "summary": "Advancing frontier cyber defense with Gemini Titanium&nbsp;&nbsp;blog.google",
       "category": "Models & Research",
       "color": "#4285f4"
     },
@@ -5208,28 +5230,6 @@ const ARTICLES_DATA = {
       "color": "#4285f4"
     },
     {
-      "id": "dc371bee8933",
-      "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model - wiz.io",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XUjRTQWVhYVd0NUJ2UFJqdGlFSzRDQVpURFVTYXA0V1J4OTI3YzRWQVRLbzhYZFU3NWt2UmV1WS1wU1pBZ3BDRW1IZFJITEVLOXBRbUt1cVg0dms1LUtpU1NuVzJYMm12NHJhYTRvUQ?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T16:00:03+00:00",
-      "summary": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model&nbsp;&nbsp;wiz.io",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "87dc4616f029",
-      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T16:00:01+00:00",
-      "summary": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks&nbsp;&nbsp;CNBC",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
       "id": "cc6d3e1dfc0d",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -5239,303 +5239,6 @@ const ARTICLES_DATA = {
       "summary": "Gemini Titanium logo on a metallic blue background",
       "category": "Models & Research",
       "color": "#4285f4"
-    },
-    {
-      "id": "c27c8ad4b9a9",
-      "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
-      "source": "Gemini News",
-      "source_type": "company",
-      "published": "2026-12-16T16:00:00+00:00",
-      "summary": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours&nbsp;&nbsp;VentureBeat",
-      "category": "Models & Research",
-      "color": "#4285f4"
-    },
-    {
-      "id": "1e9357114f9f",
-      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T16:00:00+00:00",
-      "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum ...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "35ca0e286617",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T15:54:59+00:00",
-      "summary": "⬆ 61 points · 2 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "63e7626a4728",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T15:54:58+00:00",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "category": "Tools & Stack",
-      "color": "#0d9488"
-    },
-    {
-      "id": "22c18b56137e",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T15:45:27+00:00",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, i...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "9733d5e289f9",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T15:34:04+00:00",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "category": "Policy & Safety",
-      "color": "#0d9488"
-    },
-    {
-      "id": "9d01d174bc22",
-      "title": "TCS & Mistral test AI crash engineering for automakers - IT Brief UK",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29qTC04bEx4eW1CekFPNUhQU2hvSk5MMTdHaXhzTWE0SFd1MzBvUnZoLUdkWWVld1F1ZGJrRWJpTUpOUjdDYlo5RFBTNFV5UkltdlNqUDhLMXZlbnJSUklmSUJkVlVaZ3NCNDQ0cXdFMldTRTluTW52eVZaTVltX3V6TE9jNlU?oc=5",
-      "source": "Mistral AI",
-      "source_type": "company",
-      "published": "2026-12-16T15:28:04+00:00",
-      "summary": "TCS & Mistral test AI crash engineering for automakers&nbsp;&nbsp;IT Brief UK",
-      "category": "Models & Research",
-      "color": "#f97316"
-    },
-    {
-      "id": "98459c707ed2",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T15:19:06+00:00",
-      "summary": "⬆ 534 points · 139 comments on Hacker News",
-      "category": "Tools & Stack",
-      "color": "#ff6600"
-    },
-    {
-      "id": "e3795e8dd697",
-      "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-      "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T15:09:30+00:00",
-      "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "1fe4929b37f8",
-      "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
-      "source": "ChatGPT News",
-      "source_type": "company",
-      "published": "2026-12-16T15:00:00+00:00",
-      "summary": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics&nbsp;&nbsp;Fortune",
-      "category": "Models & Research",
-      "color": "#10a37f"
-    },
-    {
-      "id": "e3fb8da4dab3",
-      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-      "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T14:59:53+00:00",
-      "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth o...",
-      "category": "Funding & Business",
-      "color": "#e11d48"
-    },
-    {
-      "id": "6fe12cc34fe3",
-      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-      "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T14:30:39+00:00",
-      "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Flex features a 6.9...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "38bcaf1170af",
-      "title": "‘They’ve ruined the very thing that made me use and pay for ChatGPT for years’ — ChatGPT’s new usage limits have left some paying subscribers feeling shortchanged - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNTHQzM3dGd0tzblFvbFJfRi04c0otd2hnVEcxLTlZUjRoOWNGb3dnTmRzLUhLc0otY1pEWE5qLVA1VmFPTWRiaTEyb3N2TkRTbXRZZElxWHNWWkwtclRKd2pCQS0yNjBkbFQwemhtY2JBVS1lS19TZWVFV3hwNTJTc1A0anphNFlGWHhPcThpV1NHUVRBS3RkLXJfQ3BBSmlmcUh3cTRpRXg4U09MejYwc0MzU0ViMDVVOGNjb013aDdTV2NKRlNzMG55cmxLYTVrM083d0JGVUtIVWhYSGhDR2ZnVnFBUWNvaUtkTkh6UHZRNjh6WFJ3cENYMVMybl9jVzMwb1IyMWxoTEYtVFI5bWR5b3NSdHFmR2puS1luS1Voc3hGRzhSY0o2TjNwazQ?oc=5",
-      "source": "ChatGPT News",
-      "source_type": "company",
-      "published": "2026-12-16T14:26:42+00:00",
-      "summary": "‘They’ve ruined the very thing that made me use and pay for ChatGPT for years’ — ChatGPT’s new usage limits have left some paying subscribers feeling shortchanged&nbsp;&nbsp;TechRadar",
-      "category": "Models & Research",
-      "color": "#10a37f"
-    },
-    {
-      "id": "a82216f2f3c1",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "source": "MIT Tech Review",
-      "source_type": "news",
-      "published": "2026-12-16T14:10:00+00:00",
-      "summary": "This is todays edition of The Download, our weekday newsletter that provides a daily dose of whats going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out...",
-      "category": "Big Tech News",
-      "color": "#b91c1c"
-    },
-    {
-      "id": "3987f4a3c60d",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Tech Review",
-      "source_type": "news",
-      "published": "2026-12-16T14:00:00+00:00",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. Thats the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a...",
-      "category": "Big Tech News",
-      "color": "#b91c1c"
-    },
-    {
-      "id": "e6e5333c2bf5",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "source_type": "news",
-      "published": "2026-12-16T14:00:00+00:00",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "category": "Big Tech News",
-      "color": "#0d9488"
-    },
-    {
-      "id": "70c1a36db404",
-      "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-      "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T14:00:00+00:00",
-      "summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery...",
-      "category": "Funding & Business",
-      "color": "#e11d48"
-    },
-    {
-      "id": "02dd5b30244c",
-      "title": "Playdate is getting a $30 price cut",
-      "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T14:00:00+00:00",
-      "summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The Playdate, after being out of stock for mo...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "b7f2c9988fd6",
-      "title": "OpenAI empowers possibility in new ChatGPT campaign - Brand Innovators",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmR2RGk4OWpEb1BTaDlGdnRQemtjOVBURXhwOVUwd0lFank0NDRqSTJvMkxBQ0otVHUzY0tvTTRUeEdGQTlaZWJNTDVjeWIzSVBmUGlaWEktMDIwc1NQUjdFaHRfeEQ5T21Yd3RQRlhuc3FpU2lzOTZXRjAtaUlFQW52SV94UXZk?oc=5",
-      "source": "ChatGPT News",
-      "source_type": "company",
-      "published": "2026-12-16T13:51:52+00:00",
-      "summary": "OpenAI empowers possibility in new ChatGPT campaign&nbsp;&nbsp;Brand Innovators",
-      "category": "Models & Research",
-      "color": "#10a37f"
-    },
-    {
-      "id": "2d1e65c598c2",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Tech Review",
-      "source_type": "news",
-      "published": "2026-12-16T13:30:00+00:00",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical ...",
-      "category": "Real-world AI Use",
-      "color": "#b91c1c"
-    },
-    {
-      "id": "191956c625c5",
-      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T13:30:00+00:00",
-      "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teen...",
-      "category": "Big Tech News",
-      "color": "#e11d48"
-    },
-    {
-      "id": "e39bb1add7a4",
-      "title": "France to Guarantee 50% of Mistral AI's €230 Million Loan in First AI Infrastructure Support - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BbW9IaEJ4Q3J5SFNMVkQ2MEpLSWNsMWZJcndEV3NuOTZwV2RzaVZzQTROOTN6cjBySHVKQ3hWYjZPNmJKRVl5ckVJYnFTaERjdTk3YXF1Yzc5bWl6S1d2TXFqMWtGY2ZqZEp2X1NGUWtLTldpamc?oc=5",
-      "source": "Mistral AI",
-      "source_type": "company",
-      "published": "2026-12-16T13:25:00+00:00",
-      "summary": "France to Guarantee 50% of Mistral AI's €230 Million Loan in First AI Infrastructure Support&nbsp;&nbsp;BigGo Finance",
-      "category": "Models & Research",
-      "color": "#f97316"
-    },
-    {
-      "id": "8a06617f51dc",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T13:13:06+00:00",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New ...",
-      "category": "Policy & Safety",
-      "color": "#e11d48"
-    },
-    {
-      "id": "dd269409398d",
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "published": "2026-12-16T13:05:07+00:00",
-      "summary": "⬆ 28 points · 16 comments on Hacker News",
-      "category": "Big Tech News",
-      "color": "#ff6600"
-    },
-    {
-      "id": "e6a6a9ced6e2",
-      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
-      "source": "Anthropic",
-      "source_type": "company",
-      "published": "2026-12-16T13:00:03+00:00",
-      "summary": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks&nbsp;&nbsp;NPR",
-      "category": "Big Tech News",
-      "color": "#d4845a"
-    },
-    {
-      "id": "331df55f125f",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Tech Review",
-      "source_type": "news",
-      "published": "2026-12-16T13:00:00+00:00",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamenta...",
-      "category": "Models & Research",
-      "color": "#b91c1c"
-    },
-    {
-      "id": "36934174276c",
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-      "source": "The Verge",
-      "source_type": "news",
-      "published": "2026-12-16T13:00:00+00:00",
-      "summary": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the unofficial tagline of Apple's smart speaker may be []",
-      "category": "Big Tech News",
-      "color": "#e11d48"
     },
     {
       "id": "0dc695fb327b",
@@ -5675,7 +5378,7 @@ const ARTICLES_DATA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
       "source": "DeepSeek",
       "source_type": "company",
-      "published": "2026-12-15T08:03:00+00:00",
+      "published": "2026-12-15T08:00:00+00:00",
       "summary": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips&nbsp;&nbsp;WSJ",
       "category": "Models & Research",
       "color": "#4f46e5"
@@ -5723,17 +5426,6 @@ const ARTICLES_DATA = {
       "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migrati...",
       "category": "Big Tech News",
       "color": "#0081fb"
-    },
-    {
-      "id": "f9e15ce3f343",
-      "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTB3X0lJaVY4TkFqd1ozaUdMTmRzeUcxaVNOeWxqSWZYekhVN3d5TFdkUzVqNHJPSkxWZGNJcFY3LVh5b2ZFUWItNjgxUVZlSzB3c1hfMEVTLWlhRHdEd2ZhQlFfcjNEZmNxRjRvQW0yek5EbHBjSXBaQW1ZU1BJUDJVcVRGTFBRdEZxWk04QWM3enFmbEdTMF9NbVdsZnNoWWRqTmlaM3FLZnZzV0FEX2ljUDBUcUNV0gG4AUFVX3lxTE81ZDdVcFAxZExUcUFOc2dJLTE0cHZFMGo5X0lRZ1hjN1lZMURNWXlPV25sd0hrSGI5M25wVU9hUTVMY0RyYnc3cDNfRk4tQ2s2SFhLbEI4NWdQREFDaGdZMnZWSWFvRjVaYWZpdFdTQnFmMlpvcmxzZVFXWDhmMllNS3NBTWJvT3BOTFZuZUJIY3R0SGl2Z3RVSWFEeWR2d25uUDVuTHFQUWZIU283TkZuaGdFMGQ4X3U?oc=5",
-      "source": "DeepSeek",
-      "source_type": "company",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips&nbsp;&nbsp;South China Morning Post",
-      "category": "Models & Research",
-      "color": "#4f46e5"
     },
     {
       "id": "71c0b60542aa",
@@ -5912,17 +5604,6 @@ const ARTICLES_DATA = {
       "color": "#0081fb"
     },
     {
-      "id": "b58bf84cad5e",
-      "title": "DeepSeek may keep its most powerful AI models closed-source for safety - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0RfV1ZlWlBOZml4WEF6Uk94NmU3NU5PLS1QeTdHLUVac2hPNXZGRm5aOEM5TEFPZ3N4Q0lmR2stVi1BRVpwZWRZUVNRVzRETm5wZEtRUG9uRkhXbjNWSVYyZVJLMmYxaHlheXN4MHdFOG9jei04bUhnejNTOFI3WlBfdnc1cmhuQnV1ckVuWEIzMnRrcWE3R1lJa2FQb0EydWpURU13bWZZZ3c5dlFmZk1mRHJsX3hVU0FjOdIBvAFBVV95cUxQMzNYcndublhHZHVhZUstTGJUNDMtWW51WlJfTFpXd0ZjcllaZXlUakM4bmFZbkZSQTZIQ0txc1lUX0lrd0tGSVh6QWxDY3E1M0NDNTN1R3lOMURNbGJnNUpmanZwQ1A1UDdCQkJfOUZQVTlmdF9kVWFkejFhdzR5OXJqNlh6bFpoTVVrd3YtZ1Rsb3Jwd2FWejlSV3NtbDFHSTBIbWp5c083VzA0WnQzU2I2ZHNSakNKTGZBLQ?oc=5",
-      "source": "DeepSeek",
-      "source_type": "company",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "DeepSeek may keep its most powerful AI models closed-source for safety&nbsp;&nbsp;South China Morning Post",
-      "category": "Models & Research",
-      "color": "#4f46e5"
-    },
-    {
       "id": "dfe82841bb4f",
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
@@ -5941,17 +5622,6 @@ const ARTICLES_DATA = {
       "source_type": "company",
       "published": "2026-12-03T08:00:00+00:00",
       "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount&nbsp;&nbsp;Reuters",
-      "category": "Models & Research",
-      "color": "#4f46e5"
-    },
-    {
-      "id": "e0010e66770f",
-      "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
-      "source": "DeepSeek",
-      "source_type": "company",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips&nbsp;&nbsp;South China Morning Post",
       "category": "Models & Research",
       "color": "#4f46e5"
     },
@@ -6055,13 +5725,13 @@ const ARTICLES_DATA = {
       "color": "#1a1a1a"
     },
     {
-      "id": "0fa7d3bac19f",
-      "title": "SpaceXAI Grok 4.5 is 11th on Openrouter Token Share - NextBigFuture.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzNhV3RWQUdWejNpeE40bVg1cXJkc3V1a1l2RDRsWnFhVS1DMzNONE85UE5wX3cyaEhrN2wybmF4VXQycU1aN05pUUpEbGFrYm5ZaS00SDZjOHRYVW5ERk9GM25fb25weUE0ZDd2NjdXUnE3TEVpa2ZVbWhwUHVBd2pqUzE5WHp1cVRFVXRqY3EyWUVxWl8zTWp3?oc=5",
+      "id": "12400ec9b54d",
+      "title": "XAI Grok 4.5 Tracking Against Anthropic Opus 4.8 - NextBigFuture.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnhybURkaTdxeUVJVER0SHFVX1JWNGdrT29iSGdnMTJDcTMtOE1feDZpVk5kZlBhUUtrNnlnSFF0dWtrSHB6cXNHNUl1Y25lYXdIZTJLRGlfN3ZpaXpzb1pkVm1UbEpYRE5oTXlydWxCYjhXNXRRRHpkSnZXOXdKYlFzcWhEWkxncWFiSjNIYkJvZUFEMWc?oc=5",
       "source": "xAI / Grok",
       "source_type": "company",
-      "published": "2026-07-25T07:00:00+00:00",
-      "summary": "SpaceXAI Grok 4.5 is 11th on Openrouter Token Share&nbsp;&nbsp;NextBigFuture.com",
+      "published": "2026-07-13T07:00:00+00:00",
+      "summary": "XAI Grok 4.5 Tracking Against Anthropic Opus 4.8&nbsp;&nbsp;NextBigFuture.com",
       "category": "Models & Research",
       "color": "#1a1a1a"
     },
